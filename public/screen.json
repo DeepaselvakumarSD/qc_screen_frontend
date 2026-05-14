@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "jobId": "JOB-1714567890123",
+    "claimNumber": "CLM-2024-001",
+    "farmerName": "Rajesh Kumar",
+    "fatherName": "Suresh Kumar",
+    "affectedArea": {
+      "value": "71%",
+      "position": { "x": 320, "y": 370, "width": 180, "height": 40 },
+      "confidence": 0.01
+    },
+    "affectedLoss": {
+      "value": "65%",
+      "position": { "x": 320, "y": 420, "width": 180, "height": 40 },
+      "confidence": 0.75
+    },
+    "dateOfHarvest": {
+      "value": "2026-05-07",
+      "position": { "x": 320, "y": 470, "width": 180, "height": 40 },
+      "confidence": 0.07
+    },
+    "lowestConfidence": 0.01,
+    "docurl": "https://pmfby.amnex.co.in/pmfby/public/thumbnail/production/clap/2025/02/a83cf4577d5169e2be0c26c971bb9746.pdf"
+  }
+]
